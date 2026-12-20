@@ -9,13 +9,13 @@ int main(void)
         printf("NG");
         return 0;
     }
-    for(int i=1;;i++)
+    for(int count=1;;count++)
     {
         if(i>input)
         break;
         if(i%3==0||i%5==0)
         continue;
-        sum+=i;
+        sum+=count;
     }
     printf("%ld",sum);
     return 0;
