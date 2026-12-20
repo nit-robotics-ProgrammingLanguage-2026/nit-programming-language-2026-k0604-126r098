@@ -9,11 +9,11 @@ int main(void)
         printf("NG");
         return 0;
     }
-    for(int count=1;;count++)
+    for(int count=1;;count++) //countを1から1ずつ増やして繰り返す
     {
-        if(i>input)
+        if(count>input) //countがinputを超えたらループを抜ける
         break;
-        if(count%3==0||count%5==0)
+        if(count%3==0||count%5==0) //countが３の倍数または５の倍数であるときはcountを増やさずループする
         continue;
         sum+=count;
     }
